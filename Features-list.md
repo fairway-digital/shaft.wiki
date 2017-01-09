@@ -9,6 +9,7 @@ Welcome to the pbjs-backbone wiki!
 * npm publish
 * Doc / wiki /website
 * Examples
+* Versioning
 
 ## Infra
 
