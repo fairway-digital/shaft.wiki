@@ -20,6 +20,9 @@ Welcome to the pbjs-backbone wiki!
 # Misc
 
 * proto import
+* Any Message
+* Packages
+* Options
 
 ## Model
 
@@ -30,6 +33,8 @@ Welcome to the pbjs-backbone wiki!
 * Field validation
 * Model validation
 * Nested Models
+* Oneof
+* Map
 
 ## Collection
 
@@ -46,6 +51,8 @@ Welcome to the pbjs-backbone wiki!
 
 * Model
 * Collection
+* toJSON
+* parse
 
 ## Views
 
