@@ -35,6 +35,7 @@ Welcome to the pbjs-backbone wiki!
 
 * As type
 * Internals
+* Allow alias
 
 ## Sync
 
