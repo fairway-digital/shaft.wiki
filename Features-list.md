@@ -4,7 +4,7 @@ Welcome to the pbjs-backbone wiki!
 
 ## Architecture
 
-* Modules
+* Typescript (modules/typings)
 * Packaging
 * npm publish
 * Doc / wiki /website
