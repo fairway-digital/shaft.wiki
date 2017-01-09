@@ -2,6 +2,11 @@ Welcome to the pbjs-backbone wiki!
 
 # Features
 
+## Architecture
+
+* Modules
+* Packaging
+
 ## Infra
 
 * Unit test
