@@ -6,11 +6,15 @@ Welcome to the pbjs-backbone wiki!
 
 * Modules
 * Packaging
+* npm publish
+* Doc / wiki /website
+* Examples
 
 ## Infra
 
 * Unit test
 * Coverage integration
+* Github extensions (Travis)
 
 ## Model
 
