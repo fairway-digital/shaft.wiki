@@ -22,6 +22,7 @@ Welcome to the pbjs-backbone wiki!
 * Scalar fields
 * Repeated fields
 * Required fields
+* Reserved fields
 * Field validation
 * Model validation
 
