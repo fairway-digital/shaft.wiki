@@ -17,6 +17,10 @@ Welcome to the pbjs-backbone wiki!
 * Coverage integration
 * Github extensions (Travis)
 
+# Misc
+
+* proto import
+
 ## Model
 
 * Scalar fields
@@ -25,6 +29,7 @@ Welcome to the pbjs-backbone wiki!
 * Reserved fields
 * Field validation
 * Model validation
+* Nested Models
 
 ## Collection
 
