@@ -4,7 +4,7 @@ Welcome to the pbjs-backbone wiki!
 
 ## Architecture
 
-* Typescript (modules/typings)
+* ~~Typescript (modules/typings)~~
 * Packaging
 * npm publish
 * Doc / wiki /website
@@ -13,22 +13,22 @@ Welcome to the pbjs-backbone wiki!
 
 ## Infra
 
-* Unit test
-* Coverage integration
-* Github extensions (Travis)
+* ~~Unit test~~
+* ~~Coverage integration~~
+* ~~Github extensions (Travis)~~
 
 # Misc
 
 * proto import
-* Any Message
+* ~~Any Message~~
 * Packages
 * Options
 
 ## Model
 
-* Scalar fields
-* Repeated fields
-* Required fields
+* ~~Scalar fields~~
+* ~~Repeated fields~~
+* ~~Required fields~~
 * Reserved fields
 * Field validation
 * Model validation
@@ -38,13 +38,13 @@ Welcome to the pbjs-backbone wiki!
 
 ## Collection
 
-* Typed collection
+* ~~Typed collection~~
 * Validation
 
 ## Enum
 
-* As type
-* Internals
+* ~~As type~~
+* ~~Internals~~
 * Allow alias
 
 ## Sync
