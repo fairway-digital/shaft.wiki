@@ -21,7 +21,7 @@ Welcome to the pbjs-backbone wiki!
 
 * proto import
 * ~~Any Message~~
-* Packages
+* ~~Packages~~
 * Options
 
 ## Model
