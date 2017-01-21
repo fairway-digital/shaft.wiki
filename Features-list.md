@@ -9,7 +9,7 @@ Welcome to the pbjs-backbone wiki!
 * npm publish
 * Doc / wiki /website
 * Examples
-* Versioning
+* ~~Versioning~~
 
 ## Infra
 
@@ -19,7 +19,7 @@ Welcome to the pbjs-backbone wiki!
 
 # Misc
 
-* proto import
+* ~~proto import~~
 * ~~Any Message~~
 * ~~Packages~~
 * Options
